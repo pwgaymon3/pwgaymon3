@@ -1,7 +1,7 @@
 <h1 align="center">Hi👋, I'm Preston Gaymon</h1>
 <h3 align="center">Freelance Software Developer</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=pwgaymon3&label=Profile%20views&color=0e75b6&style=flat" alt="jay-study-nildana" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=pwgaymon3&label=Profile%20views&color=0e75b6&style=flat" alt="pwgaymon3" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=pwgaymon3" alt="pwgaymon3" /></a> </p>
 
