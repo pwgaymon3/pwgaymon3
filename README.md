@@ -1,33 +1,26 @@
-<h1 align="center">Hi👋, I'm Preston Gaymon</h1>
-<h3 align="center">Freelance Software Developer</h3>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=pwgaymon3"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/solar-orbits?username=pwgaymon3&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F233155287%3Fu%3Dcfba9cc2aa4eadb636045a1f63b2a72fc437b3ef%26v%3D4&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/solar-orbits?username=pwgaymon3&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F233155287%3Fu%3Dcfba9cc2aa4eadb636045a1f63b2a72fc437b3ef%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="Preston Gaymon's languages as planets" />
+</picture></a>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=pwgaymon3&label=Profile%20views&color=0e75b6&style=flat" alt="pwgaymon3" /> </p>
+<sub>I am the sun; my languages are the planets and my projects their moons.</sub>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=pwgaymon3" alt="pwgaymon3" /></a> </p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/solar-about?username=pwgaymon3&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/solar-about?username=pwgaymon3&mode=dark&v=2026-11-11" width="100%" alt="About Preston Gaymon: Freelance Software Developer" />
+</picture>
 
-- 🌱 Era Academy Certification : HTML/CSS (2025). [Verify it here](https://www.credly.com/badges/52701aaf-5ee9-4b8a-adb8-bb2343eee26b/public_url)
-- 🌱 Era Academy Certification : JavaScript (2025). [Verify it here](https://www.credly.com/badges/30e37583-7890-4663-88e0-5cc9db092296/public_url)
-- 🌱 Era Academy Certification : React (2025). [Verify it here](https://www.credly.com/badges/29b32420-f94a-4248-9785-3dae0fc7d9e0/public_url)
-- 🌱 Era Academy Certification : MySQL (2025). [Verify it here](https://www.credly.com/badges/339369f4-8425-4c77-ab4f-95d12900a027/public_url)
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=pwgaymon3&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F233155287%3Fu%3Dcfba9cc2aa4eadb636045a1f63b2a72fc437b3ef%26v%3D4" alt="pwgaymon3 stack visual" />
+</p>
 
-- 🔭 Find me on [LinkedIn](www.linkedin.com/in/preston-gaymon-682732126)
-- 🔭 Hire me on [Upwork](https://www.upwork.com/freelancers/~0159059c27721c774a?mp_source=share)
-- 📝 Follow me on Instagram (personal) [the.third.king](https://www.instagram.com/the.third.king/)
+<a href="https://github.com/pwgaymon3/pwgaymon3"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/solar-card?username=pwgaymon3&i=0&r=pwgaymon3&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/solar-card?username=pwgaymon3&i=0&r=pwgaymon3&mode=dark&v=2026-11-11" width="49%" alt="pwgaymon3: " /></picture></a>
 
-- 📫 How to reach me: p.w.gaymon3@gmail.com
-- 👨‍💻 Visit my personal website https://prestongaymon.com/
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/solar-log?username=pwgaymon3&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/solar-log?username=pwgaymon3&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-<!--
-**pwgaymon3/pwgaymon3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<a href="https://github.com/pwgaymon3">GitHub</a> · <a href="https://prestongaymon.com/">Website</a>
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<sub>Solar System · planets are languages, comets are recent pushes · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=pwgaymon3">GitSkins</a></sub>
